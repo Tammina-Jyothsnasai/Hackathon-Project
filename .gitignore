@@ -1,0 +1,16 @@
+# Large datasets excluded from GitHub
+Outputs/phase3/All_Records_With_Quality_Flags.csv
+ConversionIQ/data/raw/UC02_Shoppers_Raw.txt
+ConversionIQ/data/processed/UC02_Shoppers_Raw.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
