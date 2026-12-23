@@ -1,0 +1,12 @@
+{
+    "Phase": "Phase 6 - Statistical Analysis",
+    "Total_Sessions": 483993,
+    "Total_Purchases": 87444,
+    "Purchase_Rate_Percentage": 18.07,
+    "Confidence_Level": 95,
+    "Significance_Level": 0.05,
+    "Visitor_Comparisons": 21,
+    "Traffic_Comparisons": 105,
+    "Store_Comparisons": 15,
+    "Chi_Square_Tests": 3
+}

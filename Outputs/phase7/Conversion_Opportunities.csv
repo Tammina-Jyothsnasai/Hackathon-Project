@@ -1,0 +1,19 @@
+Category,Group,Sessions,Purchase_Rate,Gap_From_Overall,Opportunity,Illustrative_Gap_Purchases
+Store,ST04,80520,17.98,0.09,Investigate performance below overall rate,72.47
+Store,ST03,80633,17.99,0.08,Investigate performance below overall rate,64.51
+Store,ST01,80791,18.02,0.05,Investigate performance below overall rate,40.4
+Visitor,NEW_VISITOR,2956,17.83,0.24,Investigate visitor conversion barriers,7.09
+Visitor,Unknown,3143,17.44,0.63,Investigate visitor conversion barriers,19.8
+Visitor,Returning_Visitor,415953,16.56,1.51,Investigate visitor conversion barriers,6280.89
+Visitor,returning visitor,2934,16.43,1.64,Investigate visitor conversion barriers,48.12
+Traffic,999.0,3934,17.26,0.81,Investigate traffic source conversion barriers,31.87
+Traffic,8.0,6688,16.75,1.32,Investigate traffic source conversion barriers,88.28
+Traffic,1.0,86396,15.2,2.87,Investigate traffic source conversion barriers,2479.57
+Traffic,10.0,16830,12.36,5.71,Investigate traffic source conversion barriers,960.99
+Traffic,5.0,11070,11.8,6.27,Investigate traffic source conversion barriers,694.09
+Traffic,3.0,96335,11.74,6.33,Investigate traffic source conversion barriers,6098.01
+Traffic,6.0,12078,11.05,7.02,Investigate traffic source conversion barriers,847.88
+Traffic,13.0,23780,10.04,8.03,Investigate traffic source conversion barriers,1909.53
+Traffic,9.0,1351,4.59,13.48,Investigate traffic source conversion barriers,182.11
+Traffic,7.0,898,4.12,13.95,Investigate traffic source conversion barriers,125.27
+Traffic,15.0,1806,4.1,13.97,Investigate traffic source conversion barriers,252.3

@@ -1,0 +1,4 @@
+Group,Chi_Square,Degrees_of_Freedom,P_Value,Cramers_V,Minimum_Expected_Count,Significant,Effect_Interpretation
+VisitorType,5309.028785752398,6,0.0,0.10473407461277344,33.78567045391152,True,Small association
+TrafficType,11918.496801070773,14,0.0,0.15692466199546734,162.24348699258047,True,Small association
+store_code,1.981199824010498,5,0.8517402395229077,0.0020232269444842685,14491.161872175837,False,Very small association

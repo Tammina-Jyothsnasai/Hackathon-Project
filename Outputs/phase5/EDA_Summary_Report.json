@@ -1,0 +1,11 @@
+{
+    "Phase": "Phase 5 - Exploratory Data Analysis",
+    "Total_Analysis_Sessions": 483993,
+    "Total_Purchases": 87444,
+    "Non_Purchases": 396549,
+    "Overall_Purchase_Rate": 18.07,
+    "Unique_Stores": 6,
+    "Visitor_Groups": 7,
+    "Traffic_Groups": 15,
+    "Output_Folder": "d:\\Hackthon2\\output\\phase5"
+}

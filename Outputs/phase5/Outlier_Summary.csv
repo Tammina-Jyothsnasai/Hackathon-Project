@@ -1,0 +1,7 @@
+Column,Lower_Limit,Upper_Limit,Outlier_Count,Outlier_Percentage
+Administrative_Duration,-115.518138,192.53023,49661,10.28
+Informational_Duration,0.0,0.0,85621,17.72
+ProductRelated_Duration,-1623.2825500000001,3098.3120660000004,39643,8.37
+BounceRates,-0.024704359875,0.041173933125000006,69572,14.57
+ExitRates,-0.046928769499999995,0.1156166585,48035,10.07
+PageValues,0.0,0.0,98672,20.42

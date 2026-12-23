@@ -1,0 +1,10 @@
+{
+    "Project": "ConversionIQ",
+    "Recommended_Priority": "Visitor Type",
+    "Target_Group": "Returning_Visitor",
+    "Observed_Purchase_Rate": 16.55,
+    "Overall_Purchase_Rate": 18.06,
+    "Observed_Gap_Percentage_Points": 1.51,
+    "Illustrative_Gap_Sessions": 6342.01,
+    "Recommendation": "Investigate the selected group to understand the reasons for its below-average purchase rate. Validate the cause through a controlled pilot before committing to a full investment."
+}
