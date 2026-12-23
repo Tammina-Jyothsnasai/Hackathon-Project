@@ -1,5 +1,6 @@
 # Large datasets excluded from GitHub
 Outputs/phase3/All_Records_With_Quality_Flags.csv
+Outputs/phase3/UC02_Shoppers_Records_For_Review.csv
 ConversionIQ/data/raw/UC02_Shoppers_Raw.txt
 ConversionIQ/data/processed/UC02_Shoppers_Raw.csv
 
